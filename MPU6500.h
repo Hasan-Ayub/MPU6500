@@ -69,4 +69,7 @@ class MPU6500 {
     void readBytes(uint8_t reg, uint8_t length, uint8_t* data);
 };
 
+// MPU6050-compatible alias: allows MPU6050 mpu; when using this library
+typedef MPU6500 MPU6050;
+
 #endif
